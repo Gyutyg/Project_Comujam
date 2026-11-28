@@ -1,13 +1,10 @@
+//Escala da mira
+escalax = .5
+image_xscale = escalax;
 
-
-
-//Metodo de tiro
-function  atirar()
-{
-
-	if(mouse_check_button_pressed(mb_left)) 
-		{
-			obj_corredor.vida--;
-		}
+//Intervalo entre tiros
+	intervalo = 60;
+	timer = intervalo;
 	
-}
+tiro = false;	
+

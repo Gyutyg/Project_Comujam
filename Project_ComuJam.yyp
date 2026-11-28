@@ -37,7 +37,9 @@
   "resources":[
     {"id":{"name":"obj_aliado","path":"objects/obj_aliado/obj_aliado.yy",},},
     {"id":{"name":"obj_corredor","path":"objects/obj_corredor/obj_corredor.yy",},},
+    {"id":{"name":"obj_lv1","path":"objects/obj_lv1/obj_lv1.yy",},},
     {"id":{"name":"obj_mira","path":"objects/obj_mira/obj_mira.yy",},},
+    {"id":{"name":"obl_saltador","path":"objects/obl_saltador/obl_saltador.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"spr_aliado","path":"sprites/spr_aliado/spr_aliado.yy",},},
     {"id":{"name":"spr_corredor","path":"sprites/spr_corredor/spr_corredor.yy",},},
