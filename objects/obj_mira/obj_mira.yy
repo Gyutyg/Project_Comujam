@@ -11,8 +11,8 @@
   "name":"obj_mira",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Obj Chave",
+    "path":"folders/Objects/Obj Chave.yy",
   },
   "parentObjectId":null,
   "persistent":false,

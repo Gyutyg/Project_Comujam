@@ -1,15 +1,20 @@
 {
   "$GMObject":"",
-  "%Name":"obl_saltador",
-  "eventList":[],
+  "%Name":"obj_saltador",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"obl_saltador",
+  "name":"obj_saltador",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Competidores",
+    "path":"folders/Objects/Competidores.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_corredor",
+    "path":"objects/obj_corredor/obj_corredor.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -27,7 +32,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_corredor",
+    "path":"sprites/spr_corredor/spr_corredor.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
