@@ -12,6 +12,8 @@ show_debug_message(tiro)
 if(timer >= intervalo)
 	if(mouse_check_button_pressed(mb_left))
 	{
+		//Tocando o sfx
+		audio_play_sound(snd_tiro, 1, 0)
 		image_xscale = 1;
 		image_yscale = 1;
 		timer = 0
