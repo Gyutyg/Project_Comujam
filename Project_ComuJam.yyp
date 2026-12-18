@@ -79,6 +79,7 @@
     {"id":{"name":"spr_bck_nuves2","path":"sprites/spr_bck_nuves2/spr_bck_nuves2.yy",},},
     {"id":{"name":"spr_bck_nuves3","path":"sprites/spr_bck_nuves3/spr_bck_nuves3.yy",},},
     {"id":{"name":"spr_botao","path":"sprites/spr_botao/spr_botao.yy",},},
+    {"id":{"name":"spr_capa","path":"sprites/spr_capa/spr_capa.yy",},},
     {"id":{"name":"spr_chegada","path":"sprites/spr_chegada/spr_chegada.yy",},},
     {"id":{"name":"spr_corredor","path":"sprites/spr_corredor/spr_corredor.yy",},},
     {"id":{"name":"spr_derrota1","path":"sprites/spr_derrota1/spr_derrota1.yy",},},
@@ -100,9 +101,9 @@
     {"roomId":{"name":"rm_lv1","path":"rooms/rm_lv1/rm_lv1.yy",},},
     {"roomId":{"name":"rm_lv2","path":"rooms/rm_lv2/rm_lv2.yy",},},
     {"roomId":{"name":"rm_lv3","path":"rooms/rm_lv3/rm_lv3.yy",},},
-    {"roomId":{"name":"rm_vitoria","path":"rooms/rm_vitoria/rm_vitoria.yy",},},
     {"roomId":{"name":"rm_derrota2","path":"rooms/rm_derrota2/rm_derrota2.yy",},},
     {"roomId":{"name":"rm_derrota1","path":"rooms/rm_derrota1/rm_derrota1.yy",},},
+    {"roomId":{"name":"rm_vitoria","path":"rooms/rm_vitoria/rm_vitoria.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
